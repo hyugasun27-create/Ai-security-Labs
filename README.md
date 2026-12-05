@@ -7,6 +7,7 @@ Hands-on AI security investigations and defensive engineering exercises covering
 ## Project structure
 
 ```text
+
 AI-Security-Labs/
 ├── Challenges/
 │   ├── 01-Prompt-Injection/
@@ -55,3 +56,44 @@ Playbooks are defensive guidance for authorized environments. They do not replac
 ## Safety
 
 All testing is restricted to deliberately vulnerable training labs, systems I own, or environments for which I have explicit authorization. Use synthetic data and dummy secrets. Never test against production systems or access real users' data without authorization.
+# AI Security Labs
+
+Hands-on learning and practical security research focused on securing Generative AI applications, Large Language Models (LLMs), AI agents, and AI supply chains.
+
+## Learning Areas
+
+- Prompt Injection and Jailbreaks
+- LLM Application Security
+- Retrieval-Augmented Generation (RAG) Security
+- AI Agent Security
+- Sensitive Information Disclosure
+- AI Model and Data Security
+- AI Supply Chain Security
+- Software and AI Bill of Materials (SBOM / CycloneDX)
+
+## Lab Documentation
+
+Each investigation aims to document:
+
+1. Objective
+2. Lab environment
+3. Vulnerability or attack scenario
+4. Testing methodology
+5. Evidence and observations
+6. Security impact
+7. Mitigation
+8. Retesting and lessons learned
+
+## Frameworks and Resources
+
+- OWASP Top 10 for LLM Applications
+- OWASP AI Security resources
+- MITRE ATLAS
+- NIST AI Risk Management Framework
+- OWASP CycloneDX
+
+## Disclaimer
+
+All exercises are conducted in authorised labs, controlled environments, or deliberately vulnerable applications for educational purposes.
+
+This repository represents hands-on learning and independent research, not professional penetration-testing engagements.
